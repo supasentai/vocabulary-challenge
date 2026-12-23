@@ -820,7 +820,7 @@ button, input {
   color: var(--danger);
 }
 
-/* Choice Area (Section IV) */
+/* Choice Area (Section IV & Multiple-Choice Tests) */
 .choice-area {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
@@ -828,10 +828,14 @@ button, input {
   margin-bottom: 16px;
 }
 
+.choice-area.choice-grid-4 {
+  grid-template-columns: 1fr;
+}
+
 .choice-btn {
   min-height: 54px;
   padding: 12px 16px;
-  font-size: 1.08rem;
+  font-size: 1.04rem;
   font-weight: 700;
   border-radius: var(--radius-md);
   border: 2px solid var(--border-strong);
@@ -839,6 +843,47 @@ button, input {
   color: var(--text);
   cursor: pointer;
   transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.choice-area.choice-grid-4 .choice-btn {
+  justify-content: flex-start;
+  text-align: left;
+  font-size: 0.98rem;
+  font-weight: 600;
+  padding: 13px 16px;
+}
+
+.choice-letter {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.choice-btn.selected .choice-letter {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.choice-btn.choice-correct .choice-letter {
+  background: var(--success);
+  color: #ffffff;
+}
+
+.choice-btn.choice-wrong .choice-letter {
+  background: var(--danger);
+  color: #ffffff;
 }
 
 .choice-btn:hover:not(:disabled) {
@@ -1465,6 +1510,10 @@ button, input {
   }
 
   .test-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .choice-area.choice-grid-4 {
     grid-template-columns: repeat(2, 1fr);
   }
 

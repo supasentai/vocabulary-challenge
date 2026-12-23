@@ -2385,6 +2385,1314 @@
           "tip": "Sau giới từ 'for' là V-ing (for being late), không viết 'for late' hay 'to be late'."
         }
       ]
+    },
+    {
+      "id": "test-3",
+      "title": "Bài kiểm tra 3 (Trắc nghiệm)",
+      "subtitle": "50 câu trắc nghiệm 4 lựa chọn • Tổng hợp toàn bộ từ vựng & ngữ cảnh",
+      "estimatedMinutes": 25,
+      "questions": [
+        {
+          "id": "t3-q1",
+          "number": 1,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Hộ chiếu”?",
+          "choices": [
+            "passpot",
+            "passport",
+            "pasport",
+            "passpost"
+          ],
+          "answer": "passport",
+          "accepted": [
+            "passport"
+          ],
+          "headword": "passport (n)",
+          "ipa": "/ˈpɑːspɔːt/ (UK) · /ˈpæspɔːrt/ (US)",
+          "meaning": "hộ chiếu",
+          "explanation": "Passport (2 chữ 's' và có chữ 'r' trước 't') là giấy tờ xác nhận danh tính và quốc tịch khi đi nước ngoài.",
+          "exampleEn": "Please show your passport at the check-in desk.",
+          "exampleVi": "Vui lòng xuất trình hộ chiếu tại quầy làm thủ tục.",
+          "tip": "Nhớ ghép 2 phần: pass + port = passport."
+        },
+        {
+          "id": "t3-q2",
+          "number": 2,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Sự phát âm”?",
+          "choices": [
+            "pronounce",
+            "pronounciation",
+            "pronunciation",
+            "pronuncation"
+          ],
+          "answer": "pronunciation",
+          "accepted": [
+            "pronunciation"
+          ],
+          "headword": "pronunciation (n)",
+          "ipa": "/prəˌnʌnsiˈeɪʃn/",
+          "meaning": "sự phát âm",
+          "explanation": "Động từ là 'pronounce' (có 'ou'), nhưng khi chuyển sang danh từ 'pronunciation' thì bỏ chữ 'o' và viết là 'nun'.",
+          "exampleEn": "Good pronunciation makes your English easier to understand.",
+          "exampleVi": "Phát âm tốt giúp tiếng Anh của bạn dễ hiểu hơn.",
+          "tip": "Không bao giờ viết 'pronounciation' — đúng là pro-nun-ci-a-tion."
+        },
+        {
+          "id": "t3-q3",
+          "number": 3,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Ở nước ngoài”?",
+          "choices": [
+            "aboard",
+            "abroad",
+            "broad",
+            "board"
+          ],
+          "answer": "abroad",
+          "accepted": [
+            "abroad"
+          ],
+          "headword": "abroad (adv)",
+          "ipa": "/əˈbrɔːd/",
+          "meaning": "ở nước ngoài, ra nước ngoài",
+          "explanation": "Abroad là trạng từ chỉ ở nước ngoài (go abroad, study abroad). Đừng nhầm với 'aboard' (trên tàu/máy bay) hay 'broad' (rộng).",
+          "exampleEn": "He has worked abroad for three years.",
+          "exampleVi": "Anh ấy đã làm việc ở nước ngoài được ba năm.",
+          "tip": "Nhớ thứ tự chữ cái: a-b-r-o-a-d."
+        },
+        {
+          "id": "t3-q4",
+          "number": 4,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Thứ hai mươi”?",
+          "choices": [
+            "twentyth",
+            "twentith",
+            "twentieth",
+            "twenteeth"
+          ],
+          "answer": "twentieth",
+          "accepted": [
+            "twentieth"
+          ],
+          "headword": "twentieth (ordinal)",
+          "ipa": "/ˈtwentiəθ/",
+          "meaning": "thứ hai mươi",
+          "explanation": "Với các số tròn chục kết thúc bằng '-y' (twenty, thirty...), đổi 'y' thành 'ie' rồi thêm 'th' → twentieth.",
+          "exampleEn": "Today is the twentieth of November.",
+          "exampleVi": "Hôm nay là ngày 20 tháng 11.",
+          "tip": "twenty → twent + ie + th = twentieth."
+        },
+        {
+          "id": "t3-q5",
+          "number": 5,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Góc (hình học)”?",
+          "choices": [
+            "angel",
+            "angle",
+            "ankle",
+            "anger"
+          ],
+          "answer": "angle",
+          "accepted": [
+            "angle"
+          ],
+          "headword": "angle (n)",
+          "ipa": "/ˈæŋɡl/",
+          "meaning": "góc (hình học)",
+          "explanation": "Angle (-le) là góc trong hình học. Đừng nhầm với 'angel' (thiên thần), 'ankle' (mắt cá chân) hay 'anger' (sự tức giận).",
+          "exampleEn": "Draw a 90-degree angle with your ruler.",
+          "exampleVi": "Hãy vẽ một góc 90 độ bằng thước kẻ.",
+          "tip": "Nhớ: triangle (hình tam giác) có đuôi 'angle' → angle là góc."
+        },
+        {
+          "id": "t3-q6",
+          "number": 6,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Phong cảnh”?",
+          "choices": [
+            "scenery",
+            "senery",
+            "scenary",
+            "century"
+          ],
+          "answer": "scenery",
+          "accepted": [
+            "scenery"
+          ],
+          "headword": "scenery (n)",
+          "ipa": "/ˈsiːnəri/",
+          "meaning": "phong cảnh",
+          "explanation": "Scenery là danh từ không đếm được chỉ cảnh đẹp thiên nhiên. Chữ 'c' sau 's' là âm câm (từ gốc 'scene').",
+          "exampleEn": "We stopped the car to admire the coastal scenery.",
+          "exampleVi": "Chúng tôi dừng xe để ngắm phong cảnh ven biển.",
+          "tip": "Viết đúng: scene + ry = scenery."
+        },
+        {
+          "id": "t3-q7",
+          "number": 7,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Lịch trình, thời gian biểu”?",
+          "choices": [
+            "scedule",
+            "shedule",
+            "schedule",
+            "schedual"
+          ],
+          "answer": "schedule",
+          "accepted": [
+            "schedule"
+          ],
+          "headword": "schedule (n)",
+          "ipa": "/ˈʃedjuːl/ (UK) · /ˈskedʒuːl/ (US)",
+          "meaning": "lịch trình",
+          "explanation": "Schedule bắt đầu bằng cụm chữ 'sch-' và kết thúc bằng '-ule'.",
+          "exampleEn": "Everything went according to schedule.",
+          "exampleVi": "Mọi thứ diễn ra đúng theo lịch trình.",
+          "tip": "Nhớ viết đủ 3 chữ đầu: s-c-h-e-d-u-l-e."
+        },
+        {
+          "id": "t3-q8",
+          "number": 8,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Nguyên âm”?",
+          "choices": [
+            "consonant",
+            "vowel",
+            "syllable",
+            "clause"
+          ],
+          "answer": "vowel",
+          "accepted": [
+            "vowel"
+          ],
+          "headword": "vowel (n)",
+          "ipa": "/ˈvaʊəl/",
+          "meaning": "nguyên âm",
+          "explanation": "Vowel là nguyên âm (a, e, i, o, u), trái nghĩa với consonant (phụ âm).",
+          "exampleEn": "Use 'an' before a singular noun starting with a vowel sound.",
+          "exampleVi": "Dùng 'an' trước danh từ số ít bắt đầu bằng âm nguyên âm.",
+          "tip": "vowel = nguyên âm ↔ consonant = phụ âm."
+        },
+        {
+          "id": "t3-q9",
+          "number": 9,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Quyết định (danh từ)”?",
+          "choices": [
+            "decide",
+            "decition",
+            "decision",
+            "deciding"
+          ],
+          "answer": "decision",
+          "accepted": [
+            "decision"
+          ],
+          "headword": "decision (n)",
+          "ipa": "/dɪˈsɪʒn/",
+          "meaning": "quyết định",
+          "explanation": "Decision (đuôi -sion) là danh từ của động từ 'decide'.",
+          "exampleEn": "We need to make a final decision today.",
+          "exampleVi": "Chúng ta cần đưa ra quyết định cuối cùng trong hôm nay.",
+          "tip": "Cụm hay dùng: make a decision (đưa ra quyết định)."
+        },
+        {
+          "id": "t3-q10",
+          "number": 10,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Tập trung (động từ)”?",
+          "choices": [
+            "concentrate",
+            "consenstrate",
+            "concenter",
+            "contract"
+          ],
+          "answer": "concentrate",
+          "accepted": [
+            "concentrate"
+          ],
+          "headword": "concentrate (v)",
+          "ipa": "/ˈkɒnsntreɪt/",
+          "meaning": "tập trung",
+          "explanation": "Concentrate (v) nghĩa là tập trung chú ý vào việc đang làm, thường đi với giới từ 'on'.",
+          "exampleEn": "Turn off the TV so you can concentrate on your lesson.",
+          "exampleVi": "Tắt TV đi để bạn có thể tập trung vào bài học.",
+          "tip": "Tách 3 phần: con - cen - trate."
+        },
+        {
+          "id": "t3-q11",
+          "number": 11,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Giám đốc”?",
+          "choices": [
+            "directer",
+            "director",
+            "direction",
+            "direct"
+          ],
+          "answer": "director",
+          "accepted": [
+            "director"
+          ],
+          "headword": "director (n)",
+          "ipa": "/daɪˈrektər/",
+          "meaning": "giám đốc, đạo diễn",
+          "explanation": "Director dùng đuôi '-or' (không phải '-er') để chỉ người điều hành công ty hoặc đạo diễn phim.",
+          "exampleEn": "The director thanked all employees for their hard work.",
+          "exampleVi": "Giám đốc đã cảm ơn toàn bộ nhân viên vì sự chăm chỉ của họ.",
+          "tip": "Nhớ đuôi '-or': direc-tor (giống actor, doctor)."
+        },
+        {
+          "id": "t3-q12",
+          "number": 12,
+          "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
+          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "skill": "en_recall",
+          "inputType": "choice",
+          "prompt": "Từ nào mang nghĩa là “Vali”?",
+          "choices": [
+            "suitcase",
+            "briefcase",
+            "bookcase",
+            "staircase"
+          ],
+          "answer": "suitcase",
+          "accepted": [
+            "suitcase"
+          ],
+          "headword": "suitcase (n)",
+          "ipa": "/ˈsuːtkeɪs/",
+          "meaning": "vali",
+          "explanation": "Suitcase là vali đựng quần áo khi đi du lịch. Briefcase là cặp tài liệu, bookcase là tủ sách, staircase là cầu thang.",
+          "exampleEn": "Have you packed your suitcase for the trip?",
+          "exampleVi": "Bạn đã xếp đồ vào vali cho chuyến đi chưa?",
+          "tip": "suit (quần áo) + case (hộp) = suitcase (vali)."
+        },
+        {
+          "id": "t3-q13",
+          "number": 13,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "brake (n)",
+          "choices": [
+            "giờ giải lao",
+            "phanh, thắng xe",
+            "động cơ xe",
+            "bánh xe"
+          ],
+          "answer": "phanh, thắng xe",
+          "accepted": [
+            "phanh, thắng xe"
+          ],
+          "headword": "brake (n)",
+          "ipa": "/breɪk/",
+          "meaning": "phanh, thắng xe",
+          "explanation": "Brake (n) là phanh xe. Đừng nhầm với 'break' (giờ giải lao, làm vỡ).",
+          "exampleEn": "Always test your bike brakes before going downhill.",
+          "exampleVi": "Luôn kiểm tra phanh xe đạp trước khi xuống dốc.",
+          "tip": "brake = phanh xe ↔ break = nghỉ giải lao / làm vỡ."
+        },
+        {
+          "id": "t3-q14",
+          "number": 14,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "banquet",
+          "choices": [
+            "bữa ăn sáng",
+            "yến tiệc, tiệc lớn",
+            "quầy bán vé",
+            "bó hoa"
+          ],
+          "answer": "yến tiệc, tiệc lớn",
+          "accepted": [
+            "yến tiệc, tiệc lớn"
+          ],
+          "headword": "banquet (n)",
+          "ipa": "/ˈbæŋkwɪt/",
+          "meaning": "yến tiệc, tiệc lớn",
+          "explanation": "Banquet là bữa tiệc lớn, trang trọng dành cho nhiều người trong dịp đặc biệt.",
+          "exampleEn": "A royal banquet was prepared for the guests.",
+          "exampleVi": "Một bữa yến tiệc hoàng gia đã được chuẩn bị cho các vị khách.",
+          "tip": "Đừng nhầm với 'bouquet' (bó hoa)."
+        },
+        {
+          "id": "t3-q15",
+          "number": 15,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "biography",
+          "choices": [
+            "sinh học",
+            "địa lý",
+            "tiểu sử",
+            "đoạn văn"
+          ],
+          "answer": "tiểu sử",
+          "accepted": [
+            "tiểu sử"
+          ],
+          "headword": "biography (n)",
+          "ipa": "/baɪˈɒɡrəfi/",
+          "meaning": "tiểu sử",
+          "explanation": "Biography là cuốn sách/bài viết kể về cuộc đời của một người. Sinh học là 'biology', địa lý là 'geography'.",
+          "exampleEn": "She wrote a biography of a famous Vietnamese musician.",
+          "exampleVi": "Cô ấy đã viết tiểu sử về một nhạc sĩ nổi tiếng người Việt Nam.",
+          "tip": "bio (cuộc đời) + graphy (viết) = tiểu sử."
+        },
+        {
+          "id": "t3-q16",
+          "number": 16,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "phase",
+          "choices": [
+            "cụm từ",
+            "giai đoạn",
+            "mệnh đề",
+            "đoạn văn"
+          ],
+          "answer": "giai đoạn",
+          "accepted": [
+            "giai đoạn"
+          ],
+          "headword": "phase (n)",
+          "ipa": "/feɪz/",
+          "meaning": "giai đoạn",
+          "explanation": "Phase (KHÔNG có chữ 'r') nghĩa là giai đoạn, thời kỳ. Còn 'phrase' (CÓ chữ 'r') mới là cụm từ.",
+          "exampleEn": "The first phase of the plan is complete.",
+          "exampleVi": "Giai đoạn đầu tiên của kế hoạch đã hoàn thành.",
+          "tip": "phase = giai đoạn ↔ phrase = cụm từ."
+        },
+        {
+          "id": "t3-q17",
+          "number": 17,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "phrase",
+          "choices": [
+            "giai đoạn",
+            "cụm từ",
+            "phụ âm",
+            "từ đơn"
+          ],
+          "answer": "cụm từ",
+          "accepted": [
+            "cụm từ"
+          ],
+          "headword": "phrase (n)",
+          "ipa": "/freɪz/",
+          "meaning": "cụm từ",
+          "explanation": "Phrase (có chữ 'r') là một cụm từ đi cùng nhau mang nghĩa nhưng chưa có đủ chủ ngữ và động từ như mệnh đề (clause).",
+          "exampleEn": "'At least' is a very useful English phrase.",
+          "exampleVi": "'At least' là một cụm từ tiếng Anh rất hữu ích.",
+          "tip": "phrase (có 'r') = cụm từ ↔ phase (không có 'r') = giai đoạn."
+        },
+        {
+          "id": "t3-q18",
+          "number": 18,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "clause",
+          "choices": [
+            "mệnh đề, vế câu",
+            "cụm từ",
+            "đoạn văn",
+            "chữ cái"
+          ],
+          "answer": "mệnh đề, vế câu",
+          "accepted": [
+            "mệnh đề, vế câu"
+          ],
+          "headword": "clause (n)",
+          "ipa": "/klɔːz/",
+          "meaning": "mệnh đề, vế câu",
+          "explanation": "Clause là mệnh đề — đơn vị ngữ pháp có đủ chủ ngữ (subject) và động từ (verb).",
+          "exampleEn": "Every main clause has a subject and a verb.",
+          "exampleVi": "Mỗi mệnh đề chính đều có một chủ ngữ và một động từ.",
+          "tip": "word → phrase → clause → sentence → paragraph."
+        },
+        {
+          "id": "t3-q19",
+          "number": 19,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "funds (n)",
+          "choices": [
+            "niềm vui",
+            "quỹ, kinh phí",
+            "thẻ tín dụng",
+            "hóa đơn"
+          ],
+          "answer": "quỹ, kinh phí",
+          "accepted": [
+            "quỹ, kinh phí"
+          ],
+          "headword": "funds (n)",
+          "ipa": "/fʌndz/",
+          "meaning": "quỹ, kinh phí",
+          "explanation": "Funds (dạng số nhiều) chỉ nguồn tiền, kinh phí dành cho một dự án hoặc hoạt động.",
+          "exampleEn": "The club is raising funds for new books.",
+          "exampleVi": "Câu lạc bộ đang gây quỹ mua sách mới.",
+          "tip": "Cụm hay gặp: raise funds (gây quỹ)."
+        },
+        {
+          "id": "t3-q20",
+          "number": 20,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "curious",
+          "choices": [
+            "nghiêm túc",
+            "tò mò",
+            "lo sợ",
+            "nổi tiếng"
+          ],
+          "answer": "tò mò",
+          "accepted": [
+            "tò mò"
+          ],
+          "headword": "curious (adj)",
+          "ipa": "/ˈkjʊəriəs/",
+          "meaning": "tò mò, hiếu kỳ",
+          "explanation": "Curious nghĩa là muốn biết, tò mò tìm hiểu về điều gì đó (be curious about).",
+          "exampleEn": "I was curious about how the machine worked.",
+          "exampleVi": "Tôi tò mò muốn biết chiếc máy đó hoạt động như thế nào.",
+          "tip": "Đi với giới từ 'about': curious about something."
+        },
+        {
+          "id": "t3-q21",
+          "number": 21,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "implore",
+          "choices": [
+            "khám phá",
+            "khẩn cầu, van xin",
+            "tốt nghiệp",
+            "trích dẫn"
+          ],
+          "answer": "khẩn cầu, van xin",
+          "accepted": [
+            "khẩn cầu, van xin"
+          ],
+          "headword": "implore (v)",
+          "ipa": "/ɪmˈplɔːr/",
+          "meaning": "khẩn cầu, van xin",
+          "explanation": "Implore là cầu xin ai đó làm gì một cách tha thiết. Đừng nhầm với 'explore' (khám phá).",
+          "exampleEn": "He implored his friend not to give up.",
+          "exampleVi": "Anh ấy khẩn cầu bạn mình đừng bỏ cuộc.",
+          "tip": "implore = khẩn cầu ↔ explore = khám phá."
+        },
+        {
+          "id": "t3-q22",
+          "number": 22,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "interrupted",
+          "choices": [
+            "được quan tâm",
+            "bị gián đoạn, bị ngắt lời",
+            "được giới thiệu",
+            "bị từ chối"
+          ],
+          "answer": "bị gián đoạn, bị ngắt lời",
+          "accepted": [
+            "bị gián đoạn, bị ngắt lời"
+          ],
+          "headword": "interrupted (adj / v-ed)",
+          "ipa": "/ˌɪntəˈrʌptɪd/",
+          "meaning": "bị gián đoạn, bị ngắt lời",
+          "explanation": "Từ động từ 'interrupt' (làm gián đoạn, chen ngang). Đừng nhầm với 'interested' (quan tâm).",
+          "exampleEn": "Sorry, our phone call was interrupted.",
+          "exampleVi": "Xin lỗi, cuộc gọi của chúng ta bị gián đoạn.",
+          "tip": "interrupted (bị ngắt lời) ≠ interested (hứng thú)."
+        },
+        {
+          "id": "t3-q23",
+          "number": 23,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "disturb",
+          "choices": [
+            "làm phiền, quấy rầy",
+            "thảo luận",
+            "phân phát",
+            "mô tả"
+          ],
+          "answer": "làm phiền, quấy rầy",
+          "accepted": [
+            "làm phiền, quấy rầy"
+          ],
+          "headword": "disturb (v)",
+          "ipa": "/dɪˈstɜːb/",
+          "meaning": "làm phiền, quấy rầy",
+          "explanation": "Disturb nghĩa là cắt ngang sự yên tĩnh, giấc ngủ hoặc sự tập trung của người khác.",
+          "exampleEn": "Don't disturb your brother while he is studying.",
+          "exampleVi": "Đừng làm phiền anh trai khi anh ấy đang học bài.",
+          "tip": "Nhớ biển 'Do Not Disturb' (Xin đừng làm phiền)."
+        },
+        {
+          "id": "t3-q24",
+          "number": 24,
+          "section": "TRẮC NGHIỆM • NHỚ NGHĨA TIẾNG VIỆT",
+          "sectionInstruction": "Chọn nghĩa tiếng Việt đúng nhất cho từ/cụm từ sau.",
+          "skill": "vi_meaning",
+          "inputType": "choice",
+          "prompt": "recognize",
+          "choices": [
+            "sắp xếp lại",
+            "nhận ra, nhận biết",
+            "từ chối",
+            "đề xuất"
+          ],
+          "answer": "nhận ra, nhận biết",
+          "accepted": [
+            "nhận ra, nhận biết"
+          ],
+          "headword": "recognize (v)",
+          "ipa": "/ˈrekəɡnaɪz/",
+          "meaning": "nhận ra, nhận biết",
+          "explanation": "Recognize là nhận ra ai/cái gì vì đã từng gặp hoặc biết trước đó.",
+          "exampleEn": "I recognized her voice immediately on the phone.",
+          "exampleVi": "Tôi nhận ra giọng cô ấy ngay lập tức qua điện thoại.",
+          "tip": "Có thể viết recognize (US) hoặc recognise (UK)."
+        },
+        {
+          "id": "t3-q25",
+          "number": 25,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "I ______ seeing you again next week.",
+          "choices": [
+            "look forward to",
+            "look after",
+            "look at",
+            "look for"
+          ],
+          "answer": "look forward to",
+          "accepted": [
+            "look forward to"
+          ],
+          "headword": "look forward to + V-ing",
+          "ipa": "/lʊk ˈfɔːwəd tuː/",
+          "meaning": "mong chờ",
+          "explanation": "'Look forward to + V-ing' diễn tả sự mong đợi hào hứng. Look after = chăm sóc, look at = nhìn vào, look for = tìm kiếm.",
+          "exampleEn": "We look forward to hearing from you soon.",
+          "exampleVi": "Chúng tôi rất mong sớm nhận được tin từ bạn.",
+          "tip": "Sau 'look forward to' là V-ing (seeing) hoặc danh từ."
+        },
+        {
+          "id": "t3-q26",
+          "number": 26,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "Can I ______? I have some notes and coins.",
+          "choices": [
+            "pay by cash",
+            "pay in cash",
+            "pay on cash",
+            "pay at cash"
+          ],
+          "answer": "pay in cash",
+          "accepted": [
+            "pay in cash"
+          ],
+          "headword": "pay in cash",
+          "ipa": "/peɪ ɪn kæʃ/",
+          "meaning": "trả bằng tiền mặt",
+          "explanation": "Thanh toán bằng tiền mặt dùng giới từ 'in': pay in cash. Thanh toán bằng thẻ dùng 'by' hoặc 'with': pay by credit card.",
+          "exampleEn": "Most small street stalls prefer you to pay in cash.",
+          "exampleVi": "Hầu hết các quầy hàng nhỏ thích bạn trả tiền mặt hơn.",
+          "tip": "pay IN cash ↔ pay BY credit card."
+        },
+        {
+          "id": "t3-q27",
+          "number": 27,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "My sister sings ______.",
+          "choices": [
+            "beauty",
+            "beautiful",
+            "beautifully",
+            "beautify"
+          ],
+          "answer": "beautifully",
+          "accepted": [
+            "beautifully"
+          ],
+          "headword": "beautifully (adv)",
+          "ipa": "/ˈbjuːtɪfli/",
+          "meaning": "một cách tuyệt đẹp, rất hay",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ thường 'sings' → dùng 'beautifully' (có 2 chữ 'l'). 'Beautiful' là tính từ, 'beauty' là danh từ.",
+          "exampleEn": "The birds were singing beautifully in the trees.",
+          "exampleVi": "Những chú chim đang hót rất hay trên cây.",
+          "tip": "Động từ thường + trạng từ (-ly)."
+        },
+        {
+          "id": "t3-q28",
+          "number": 28,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "I love the ______ of this peaceful lake.",
+          "choices": [
+            "beautiful",
+            "beautifully",
+            "beauty",
+            "more beautiful"
+          ],
+          "answer": "beauty",
+          "accepted": [
+            "beauty"
+          ],
+          "headword": "beauty (n)",
+          "ipa": "/ˈbjuːti/",
+          "meaning": "vẻ đẹp",
+          "explanation": "Giữa 'the' và 'of' cần một danh từ → 'beauty' (vẻ đẹp).",
+          "exampleEn": "The beauty of the sunset amazed us all.",
+          "exampleVi": "Vẻ đẹp của hoàng hôn khiến tất cả chúng tôi ngỡ ngàng.",
+          "tip": "Cấu trúc: the + DANH TỪ + of."
+        },
+        {
+          "id": "t3-q29",
+          "number": 29,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "The shop opens every day ______ Sunday.",
+          "choices": [
+            "accept",
+            "expect",
+            "except",
+            "expert"
+          ],
+          "answer": "except",
+          "accepted": [
+            "except"
+          ],
+          "headword": "except (prep)",
+          "ipa": "/ɪkˈsept/",
+          "meaning": "ngoại trừ",
+          "explanation": "Except là giới từ mang nghĩa 'ngoại trừ'. Accept = chấp nhận, expect = mong đợi, expert = chuyên gia.",
+          "exampleEn": "Everyone passed the quiz except one student.",
+          "exampleVi": "Mọi người đều vượt qua bài kiểm tra ngoại trừ một học sinh.",
+          "tip": "Nhớ phân biệt: except (trừ ra) ≠ accept (chấp nhận)."
+        },
+        {
+          "id": "t3-q30",
+          "number": 30,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "My aunt is a famous fashion ______.",
+          "choices": [
+            "design",
+            "designer",
+            "designing",
+            "designed"
+          ],
+          "answer": "designer",
+          "accepted": [
+            "designer"
+          ],
+          "headword": "designer (n)",
+          "ipa": "/dɪˈzaɪnər/",
+          "meaning": "nhà thiết kế",
+          "explanation": "Câu giới thiệu nghề nghiệp ('is a fashion ...') cần danh từ chỉ người → 'designer' (nhà thiết kế).",
+          "exampleEn": "He works as a web designer in Ho Chi Minh City.",
+          "exampleVi": "Anh ấy làm nhà thiết kế web tại TP. Hồ Chí Minh.",
+          "tip": "design (v: thiết kế) + -er → designer (n: nhà thiết kế)."
+        },
+        {
+          "id": "t3-q31",
+          "number": 31,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "How do you ______ this English word?",
+          "choices": [
+            "pronunciation",
+            "pronounce",
+            "pronounced",
+            "pronouncing"
+          ],
+          "answer": "pronounce",
+          "accepted": [
+            "pronounce"
+          ],
+          "headword": "pronounce (v)",
+          "ipa": "/prəˈnaʊns/",
+          "meaning": "phát âm",
+          "explanation": "Sau 'How do you' cần động từ nguyên mẫu → 'pronounce'.",
+          "exampleEn": "It is tricky to pronounce 'schedule' at first.",
+          "exampleVi": "Ban đầu khá khó để phát âm từ 'schedule'.",
+          "tip": "pronounce (động từ) ≠ pronunciation (danh từ)."
+        },
+        {
+          "id": "t3-q32",
+          "number": 32,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "______ it was raining heavily, we stayed inside.",
+          "choices": [
+            "Since",
+            "Except",
+            "Until",
+            "During"
+          ],
+          "answer": "Since",
+          "accepted": [
+            "Since"
+          ],
+          "headword": "since / as / because (conj)",
+          "ipa": "/sɪns/",
+          "meaning": "vì, bởi vì",
+          "explanation": "Since, as và because đều dùng để nêu nguyên nhân ('bởi vì'). Ở đầu câu, 'Since it was raining...' mang nghĩa 'Vì trời đang mưa...'.",
+          "exampleEn": "Since we have extra time, let's review our mistakes.",
+          "exampleVi": "Vì chúng ta còn dư thời gian, hãy ôn lại các câu sai nhé.",
+          "tip": "Since + mệnh đề = bởi vì; Since + mốc thời gian (since Monday) = kể từ."
+        },
+        {
+          "id": "t3-q33",
+          "number": 33,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "Everyone in my class ______ ready for the test.",
+          "choices": [
+            "is",
+            "are",
+            "were",
+            "be"
+          ],
+          "answer": "is",
+          "accepted": [
+            "is"
+          ],
+          "headword": "everyone + V (số ít)",
+          "ipa": "/ˈevriwʌn/",
+          "meaning": "mọi người",
+          "explanation": "Dù mang nghĩa 'mọi người', đại từ 'everyone' luôn chia với động từ SỐ ÍT → 'Everyone is ready'.",
+          "exampleEn": "Everyone enjoys learning with interactive quizzes.",
+          "exampleVi": "Mọi người đều thích học bằng các bài trắc nghiệm tương tác.",
+          "tip": "Luôn nhớ: everyone / everybody + động từ số ít (is, has, does)."
+        },
+        {
+          "id": "t3-q34",
+          "number": 34,
+          "section": "TRẮC NGHIỆM • NGỮ CẢNH",
+          "sectionInstruction": "Chọn đáp án đúng nhất để điền vào chỗ trống.",
+          "skill": "context_use",
+          "inputType": "choice",
+          "prompt": "We ______ live in Hue, but we moved to Hanoi last year.",
+          "choices": [
+            "use to",
+            "used to",
+            "are used to",
+            "using to"
+          ],
+          "answer": "used to",
+          "accepted": [
+            "used to"
+          ],
+          "headword": "used to + V",
+          "ipa": "/ˈjuːst tə/",
+          "meaning": "đã từng",
+          "explanation": "'Used to + V nguyên mẫu' diễn tả việc đã từng xảy ra trong quá khứ nhưng nay không còn nữa.",
+          "exampleEn": "She used to be afraid of dogs when she was small.",
+          "exampleVi": "Hồi nhỏ cô ấy đã từng sợ chó.",
+          "tip": "Nhớ có chữ 'd' trong câu khẳng định: used to."
+        },
+        {
+          "id": "t3-q35",
+          "number": 35,
+          "section": "TRẮC NGHIỆM • PHÂN BIỆT TỪ DỄ NHẦM",
+          "sectionInstruction": "Chọn từ đúng nhất theo ngữ cảnh để tránh nhầm lẫn.",
+          "skill": "confusables",
+          "inputType": "choice",
+          "prompt": "We usually ______ a movie together on Saturday nights.",
+          "choices": [
+            "watch",
+            "look",
+            "see",
+            "glance"
+          ],
+          "answer": "watch",
+          "accepted": [
+            "watch"
+          ],
+          "headword": "watch (v)",
+          "ipa": "/wɒtʃ/",
+          "meaning": "xem, theo dõi",
+          "explanation": "• Watch: xem, theo dõi một hoạt động diễn ra trong thời gian dài (TV, phim, trận đấu).\n• Look at: hướng mắt nhìn vào.\n• See: nhìn thấy bằng mắt.",
+          "exampleEn": "Let's watch the football match on TV.",
+          "exampleVi": "Hãy cùng xem trận bóng đá trên TV nào.",
+          "tip": "TV / movie / match → luôn dùng 'watch'."
+        },
+        {
+          "id": "t3-q36",
+          "number": 36,
+          "section": "TRẮC NGHIỆM • PHÂN BIỆT TỪ DỄ NHẦM",
+          "sectionInstruction": "Chọn từ đúng nhất theo ngữ cảnh để tránh nhầm lẫn.",
+          "skill": "confusables",
+          "inputType": "choice",
+          "prompt": "Please ______ at the map and find the airport.",
+          "choices": [
+            "see",
+            "watch",
+            "look",
+            "view"
+          ],
+          "answer": "look",
+          "accepted": [
+            "look"
+          ],
+          "headword": "look at (v)",
+          "ipa": "/lʊk/",
+          "meaning": "nhìn vào",
+          "explanation": "'Look at' là chủ động hướng mắt nhìn vào một vật cụ thể (có giới từ 'at' đi kèm).",
+          "exampleEn": "Look at that beautiful bridge over the river!",
+          "exampleVi": "Hãy nhìn cây cầu tuyệt đẹp bắc qua sông kìa!",
+          "tip": "Có giới từ 'at' ngay sau chỗ trống → chọn 'look'."
+        },
+        {
+          "id": "t3-q37",
+          "number": 37,
+          "section": "TRẮC NGHIỆM • PHÂN BIỆT TỪ DỄ NHẦM",
+          "sectionInstruction": "Chọn từ đúng nhất theo ngữ cảnh để tránh nhầm lẫn.",
+          "skill": "confusables",
+          "inputType": "choice",
+          "prompt": "Our plane will ______ in London at 8 a.m.",
+          "choices": [
+            "come",
+            "arrive",
+            "reach",
+            "go"
+          ],
+          "answer": "arrive",
+          "accepted": [
+            "arrive"
+          ],
+          "headword": "arrive in (v)",
+          "ipa": "/əˈraɪv/",
+          "meaning": "đến nơi (thành phố, quốc gia)",
+          "explanation": "Dùng 'arrive in' với thành phố/quốc gia (London) và 'arrive at' với địa điểm nhỏ (station, airport). 'Reach' không đi với 'in', 'come' không dùng 'come in London' trong nghĩa cập bến.",
+          "exampleEn": "What time did you arrive at the airport?",
+          "exampleVi": "Bạn đã đến sân bay lúc mấy giờ?",
+          "tip": "arrive IN + thành phố/nước; arrive AT + nhà ga/sân bay."
+        },
+        {
+          "id": "t3-q38",
+          "number": 38,
+          "section": "TRẮC NGHIỆM • PHÂN BIỆT TỪ DỄ NHẦM",
+          "sectionInstruction": "Chọn từ đúng nhất theo ngữ cảnh để tránh nhầm lẫn.",
+          "skill": "confusables",
+          "inputType": "choice",
+          "prompt": "Would you like to ______ to my house for dinner?",
+          "choices": [
+            "arrive",
+            "come",
+            "reach",
+            "attend"
+          ],
+          "answer": "come",
+          "accepted": [
+            "come"
+          ],
+          "headword": "come to (v)",
+          "ipa": "/kʌm/",
+          "meaning": "đến (về phía người nói)",
+          "explanation": "Khi mời ai đó đến nhà mình (hướng về phía người nói) và có giới từ 'to', ta dùng 'come to'. Không bao giờ nói 'arrive to'.",
+          "exampleEn": "Can you come here and help me for a minute?",
+          "exampleVi": "Bạn có thể lại đây giúp tôi một phút không?",
+          "tip": "Không dùng 'arrive to' → dùng 'come to'."
+        },
+        {
+          "id": "t3-q39",
+          "number": 39,
+          "section": "TRẮC NGHIỆM • PHÂN BIỆT TỪ DỄ NHẦM",
+          "sectionInstruction": "Chọn từ đúng nhất theo ngữ cảnh để tránh nhầm lẫn.",
+          "skill": "confusables",
+          "inputType": "choice",
+          "prompt": "It takes regular practice to ______ a new skill.",
+          "choices": [
+            "require",
+            "request",
+            "acquire",
+            "inquire"
+          ],
+          "answer": "acquire",
+          "accepted": [
+            "acquire"
+          ],
+          "headword": "acquire (v)",
+          "ipa": "/əˈkwaɪər/",
+          "meaning": "có được, học được (kỹ năng)",
+          "explanation": "• Acquire: học được, tiếp thu được (acquire a skill).\n• Require: đòi hỏi, yêu cầu bắt buộc (require a passport).\n• Request: đề nghị một cách lịch sự (request help).",
+          "exampleEn": "Students can acquire vocabulary faster by active recall.",
+          "exampleVi": "Học sinh có thể tiếp thu từ vựng nhanh hơn nhờ gợi nhớ chủ động.",
+          "tip": "Nhớ bộ 3: acquire a skill · request help · require a passport."
+        },
+        {
+          "id": "t3-q40",
+          "number": 40,
+          "section": "TRẮC NGHIỆM • PHÂN BIỆT TỪ DỄ NHẦM",
+          "sectionInstruction": "Chọn từ đúng nhất theo ngữ cảnh để tránh nhầm lẫn.",
+          "skill": "confusables",
+          "inputType": "choice",
+          "prompt": "The hotel ______ are always polite and ready to help.",
+          "choices": [
+            "employee",
+            "staff",
+            "customer",
+            "guest"
+          ],
+          "answer": "staff",
+          "accepted": [
+            "staff"
+          ],
+          "headword": "staff (n)",
+          "ipa": "/stɑːf/",
+          "meaning": "đội ngũ nhân viên",
+          "explanation": "• Staff: danh từ tập hợp chỉ đội ngũ nhân viên (đi với 'are' ở câu này).\n• Employee: một nhân viên (số ít → phải là 'employees' mới đi với 'are').\n• Guest: khách lưu trú/khách mời; Customer: khách mua hàng.",
+          "exampleEn": "All members of staff attended the meeting.",
+          "exampleVi": "Tất cả thành viên trong đội ngũ nhân viên đều tham dự cuộc họp.",
+          "tip": "staff = đội ngũ nhân viên; an employee = một nhân viên."
+        },
+        {
+          "id": "t3-q41",
+          "number": 41,
+          "section": "TRẮC NGHIỆM • PHÂN BIỆT TỪ DỄ NHẦM",
+          "sectionInstruction": "Chọn từ đúng nhất theo ngữ cảnh để tránh nhầm lẫn.",
+          "skill": "confusables",
+          "inputType": "choice",
+          "prompt": "Please put the fresh juice in the ______ to keep it cold.",
+          "choices": [
+            "bridge",
+            "fridge",
+            "edge",
+            "brake"
+          ],
+          "answer": "fridge",
+          "accepted": [
+            "fridge"
+          ],
+          "headword": "fridge (n)",
+          "ipa": "/frɪdʒ/",
+          "meaning": "tủ lạnh",
+          "explanation": "Fridge = tủ lạnh (bắt đầu bằng 'fr-' giống 'freeze'). Bridge = cây cầu (bắt đầu bằng 'br-').",
+          "exampleEn": "There is some cold water in the fridge.",
+          "exampleVi": "Có một ít nước lạnh trong tủ lạnh.",
+          "tip": "fridge (tủ lạnh) ≠ bridge (cây cầu)."
+        },
+        {
+          "id": "t3-q42",
+          "number": 42,
+          "section": "TRẮC NGHIỆM • PHÂN BIỆT TỪ DỄ NHẦM",
+          "sectionInstruction": "Chọn từ đúng nhất theo ngữ cảnh để tránh nhầm lẫn.",
+          "skill": "confusables",
+          "inputType": "choice",
+          "prompt": "I ______ for arriving late to the meeting.",
+          "choices": [
+            "sorry",
+            "apologize",
+            "afraid",
+            "excuse"
+          ],
+          "answer": "apologize",
+          "accepted": [
+            "apologize"
+          ],
+          "headword": "apologize (v)",
+          "ipa": "/əˈpɒlədʒaɪz/",
+          "meaning": "xin lỗi",
+          "explanation": "Chỗ trống đứng ngay sau chủ ngữ 'I' và không có động từ 'am' nên cần ĐỘNG TỪ 'apologize' (apologize for + V-ing). 'Sorry' là tính từ nên phải dùng 'I am sorry'.",
+          "exampleEn": "She apologized for interrupting the class.",
+          "exampleVi": "Cô ấy đã xin lỗi vì làm gián đoạn lớp học.",
+          "tip": "I apologize (động từ) ↔ I am sorry (tính từ)."
+        },
+        {
+          "id": "t3-q43",
+          "number": 43,
+          "section": "TRẮC NGHIỆM • TÌNH HUỐNG & VIẾT CÂU",
+          "sectionInstruction": "Chọn cách hiểu hoặc câu tiếng Anh đúng nhất trong tình huống.",
+          "skill": "writing_translation",
+          "inputType": "choice",
+          "prompt": "Biển báo ở cửa thấp ghi “**Mind your head!**” có nghĩa là gì?",
+          "choices": [
+            "Hãy nghĩ thật kỹ!",
+            "Coi chừng va đầu!",
+            "Đội mũ vào khi đi qua!",
+            "Cửa đang đóng!"
+          ],
+          "answer": "Coi chừng va đầu!",
+          "accepted": [
+            "Coi chừng va đầu!"
+          ],
+          "headword": "Mind your head!",
+          "ipa": "/maɪnd jɔː hed/",
+          "meaning": "Coi chừng va đầu!",
+          "explanation": "Trong biển báo, 'mind' mang nghĩa 'cẩn thận, chú ý'. 'Mind your head!' nhắc người đi qua cúi đầu ở cửa thấp.",
+          "exampleEn": "Mind your head when entering the old tunnel.",
+          "exampleVi": "Coi chừng va đầu khi đi vào đường hầm cũ.",
+          "tip": "Mind your head! = Coi chừng va đầu!"
+        },
+        {
+          "id": "t3-q44",
+          "number": 44,
+          "section": "TRẮC NGHIỆM • TÌNH HUỐNG & VIẾT CÂU",
+          "sectionInstruction": "Chọn cách hiểu hoặc câu tiếng Anh đúng nhất trong tình huống.",
+          "skill": "writing_translation",
+          "inputType": "choice",
+          "prompt": "Lễ tân khách sạn nói “**We’re completely full.**” nghĩa là gì?",
+          "choices": [
+            "Chúng tôi đã ăn rất no.",
+            "Chúng tôi đã hết phòng.",
+            "Chúng tôi đang rất bận.",
+            "Chúng tôi hoàn toàn đồng ý."
+          ],
+          "answer": "Chúng tôi đã hết phòng.",
+          "accepted": [
+            "Chúng tôi đã hết phòng."
+          ],
+          "headword": "We're completely full.",
+          "ipa": "/wɪər kəmˈpliːtli fʊl/",
+          "meaning": "Chúng tôi đã hết phòng.",
+          "explanation": "Trong tình huống khách sạn, 'full' mang nghĩa đã kín chỗ, hết phòng trống (khác với 'I'm full' khi ăn uống nghĩa là no bụng).",
+          "exampleEn": "Sorry, we're completely full tonight.",
+          "exampleVi": "Xin lỗi, tối nay chúng tôi đã hết phòng.",
+          "tip": "Luôn dựa vào ngữ cảnh để dịch đúng từ đa nghĩa 'full'."
+        },
+        {
+          "id": "t3-q45",
+          "number": 45,
+          "section": "TRẮC NGHIỆM • TÌNH HUỐNG & VIẾT CÂU",
+          "sectionInstruction": "Chọn cách hiểu hoặc câu tiếng Anh đúng nhất trong tình huống.",
+          "skill": "writing_translation",
+          "inputType": "choice",
+          "prompt": "Trong câu “The first **letter** of my name is H.”, từ **letter** nghĩa là gì?",
+          "choices": [
+            "lá thư",
+            "chữ cái",
+            "từ vựng",
+            "câu văn"
+          ],
+          "answer": "chữ cái",
+          "accepted": [
+            "chữ cái"
+          ],
+          "headword": "letter (n)",
+          "ipa": "/ˈletər/",
+          "meaning": "chữ cái (trong ngữ cảnh tên/bảng chữ cái)",
+          "explanation": "Khi nhắc đến ký tự trong tên ('is H'), 'letter' là chữ cái. Khi nói 'write a letter to someone', 'letter' là lá thư.",
+          "exampleEn": "A is the first letter of the alphabet.",
+          "exampleVi": "A là chữ cái đầu tiên trong bảng chữ cái.",
+          "tip": "letter có 2 nghĩa chính: lá thư & chữ cái."
+        },
+        {
+          "id": "t3-q46",
+          "number": 46,
+          "section": "TRẮC NGHIỆM • TÌNH HUỐNG & VIẾT CÂU",
+          "sectionInstruction": "Chọn câu tiếng Anh đúng ngữ pháp nhất.",
+          "skill": "writing_translation",
+          "inputType": "choice",
+          "prompt": "Chọn câu tiếng Anh đúng cho nghĩa: “Tôi hoàn toàn đồng ý.”",
+          "choices": [
+            "I am completely agree.",
+            "I completely agree.",
+            "I complete agree.",
+            "I agree complete."
+          ],
+          "answer": "I completely agree.",
+          "accepted": [
+            "I completely agree."
+          ],
+          "headword": "I completely agree.",
+          "ipa": "/aɪ kəmˈpliːtli əˈɡriː/",
+          "meaning": "Tôi hoàn toàn đồng ý.",
+          "explanation": "'Agree' là động từ thường nên KHÔNG dùng 'am' đứng trước, và dùng trạng từ 'completely' để bổ nghĩa cho động từ.",
+          "exampleEn": "That's a very fair point. I completely agree.",
+          "exampleVi": "Đó là một quan điểm rất hợp lý. Tôi hoàn toàn đồng ý.",
+          "tip": "Tránh lỗi sai: KHÔNG viết 'I am agree'."
+        },
+        {
+          "id": "t3-q47",
+          "number": 47,
+          "section": "TRẮC NGHIỆM • TÌNH HUỐNG & VIẾT CÂU",
+          "sectionInstruction": "Chọn câu tiếng Anh đúng ngữ pháp nhất.",
+          "skill": "writing_translation",
+          "inputType": "choice",
+          "prompt": "Chọn câu tiếng Anh đúng cho nghĩa: “Tôi sợ chó.”",
+          "choices": [
+            "I afraid of dogs.",
+            "I'm afraid to dogs.",
+            "I'm afraid of dogs.",
+            "I'm afraid with dogs."
+          ],
+          "answer": "I'm afraid of dogs.",
+          "accepted": [
+            "I'm afraid of dogs."
+          ],
+          "headword": "be afraid of + N",
+          "ipa": "/aɪm əˈfreɪd əv dɒɡz/",
+          "meaning": "Tôi sợ chó.",
+          "explanation": "'Afraid' là tính từ nên cần động từ to be ('I'm / I am') và đi với giới từ 'of': be afraid of something.",
+          "exampleEn": "Many people are afraid of spiders.",
+          "exampleVi": "Nhiều người sợ nhện.",
+          "tip": "Công thức chuẩn: be afraid OF + danh từ / V-ing."
+        },
+        {
+          "id": "t3-q48",
+          "number": 48,
+          "section": "TRẮC NGHIỆM • TÌNH HUỐNG & VIẾT CÂU",
+          "sectionInstruction": "Chọn câu tiếng Anh đúng ngữ pháp nhất.",
+          "skill": "writing_translation",
+          "inputType": "choice",
+          "prompt": "Chọn câu tiếng Anh đúng cho nghĩa: “Tôi xin lỗi vì đến muộn.”",
+          "choices": [
+            "I apologize for late.",
+            "I apologize for being late.",
+            "I apologize to be late.",
+            "I am apologize for being late."
+          ],
+          "answer": "I apologize for being late.",
+          "accepted": [
+            "I apologize for being late."
+          ],
+          "headword": "apologize for + V-ing",
+          "ipa": "/aɪ əˈpɒlədʒaɪz fɔː ˈbiːɪŋ leɪt/",
+          "meaning": "Tôi xin lỗi vì đến muộn.",
+          "explanation": "Sau giới từ 'for' phải là V-ing ('being late') hoặc danh từ. Không dùng 'am' trước động từ thường 'apologize'.",
+          "exampleEn": "I apologize for keeping you waiting.",
+          "exampleVi": "Tôi xin lỗi vì đã để bạn phải chờ.",
+          "tip": "Cấu trúc: apologize FOR + V-ing."
+        },
+        {
+          "id": "t3-q49",
+          "number": 49,
+          "section": "TRẮC NGHIỆM • TÌNH HUỐNG & VIẾT CÂU",
+          "sectionInstruction": "Chọn đáp án đúng nhất.",
+          "skill": "writing_translation",
+          "inputType": "choice",
+          "prompt": "Dạng đầy đủ của “**We’re**” là gì?",
+          "choices": [
+            "We were",
+            "We are",
+            "We have",
+            "Where are"
+          ],
+          "answer": "We are",
+          "accepted": [
+            "We are"
+          ],
+          "headword": "We're = We are",
+          "ipa": "/wiː ɑːr/",
+          "meaning": "Chúng tôi là / Chúng ta đang...",
+          "explanation": "'We're' là dạng viết tắt của 'We are'. Đừng nhầm với 'We were' (quá khứ) hay 'Where' (ở đâu).",
+          "exampleEn": "We are happy to welcome all new students.",
+          "exampleVi": "Chúng tôi rất vui được chào đón tất cả các bạn học sinh mới.",
+          "tip": "We're = We are."
+        },
+        {
+          "id": "t3-q50",
+          "number": 50,
+          "section": "TRẮC NGHIỆM • TÌNH HUỐNG & VIẾT CÂU",
+          "sectionInstruction": "Chọn cách hiểu đúng nhất trong giao tiếp.",
+          "skill": "writing_translation",
+          "inputType": "choice",
+          "prompt": "Khi ai đó hỏi “**Do you mind if I open the window?**”, câu hỏi này nghĩa là gì?",
+          "choices": [
+            "Bạn có nhớ mở cửa sổ không?",
+            "Bạn có phiền không nếu tôi mở cửa sổ?",
+            "Bạn có thể đóng cửa sổ giúp tôi không?",
+            "Bạn có thích ngồi cạnh cửa sổ không?"
+          ],
+          "answer": "Bạn có phiền không nếu tôi mở cửa sổ?",
+          "accepted": [
+            "Bạn có phiền không nếu tôi mở cửa sổ?"
+          ],
+          "headword": "Do you mind...?",
+          "ipa": "/duː juː maɪnd/",
+          "meaning": "Bạn có phiền không...?",
+          "explanation": "'Do you mind...?' là mẫu câu lịch sự để xin phép trước khi làm điều gì đó.",
+          "exampleEn": "Do you mind if I sit next to you? — No, not at all!",
+          "exampleVi": "Bạn có phiền không nếu tôi ngồi cạnh bạn? — Không phiền chút nào!",
+          "tip": "Nếu đồng ý cho phép, trả lời 'No, not at all' (Không phiền đâu)."
+        }
+      ]
     }
   ]
 }

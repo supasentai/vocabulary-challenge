@@ -385,14 +385,26 @@ function renderCurrentQuestion() {
   if (q.inputType === 'choice' && Array.isArray(q.choices)) {
     textWrap.classList.add('hidden');
     choiceWrap.classList.remove('hidden');
+    choiceWrap.classList.toggle('choice-grid-4', q.choices.length >= 4);
     choiceWrap.innerHTML = '';
 
-    q.choices.forEach((choice) => {
+    const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
+    q.choices.forEach((choice, idx) => {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'choice-btn';
-      btn.textContent = choice;
       btn.dataset.value = choice;
+      if (q.choices.length >= 4) {
+        const badge = document.createElement('span');
+        badge.className = 'choice-letter';
+        badge.textContent = letters[idx] || String(idx + 1);
+        const label = document.createElement('span');
+        label.textContent = choice;
+        btn.appendChild(badge);
+        btn.appendChild(label);
+      } else {
+        btn.textContent = choice;
+      }
       btn.addEventListener('click', () => {
         if (currentGraded) return;
         selectedChoice = choice;
@@ -974,7 +986,7 @@ function bindEvents() {
       return;
     }
 
-    if (!currentGraded && ['1', '2', '3'].includes(e.key)) {
+    if (!currentGraded && ['1', '2', '3', '4'].includes(e.key)) {
       const q = getActiveQuestion();
       if (q?.inputType === 'choice' && Array.isArray(q.choices)) {
         const idx = Number(e.key) - 1;

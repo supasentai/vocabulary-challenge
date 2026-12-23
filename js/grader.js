@@ -146,7 +146,8 @@ function analyzeSpellingDiff(userNorm, targetNorm) {
  */
 export function gradeAnswer(question, rawInput) {
   const userNorm = normalizeText(rawInput, { stripEndPunctuation: true });
-  const acceptedList = (question.accepted || [question.answer]).map((a) =>
+  const rawAccepted = [...(question.accepted || []), question.answer].filter(Boolean);
+  const acceptedList = rawAccepted.map((a) =>
     normalizeText(a, { stripEndPunctuation: true })
   );
 
