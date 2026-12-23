@@ -8,7 +8,7 @@ import {
   downloadTeacherReport
 } from './report.js';
 
-const STORAGE_KEY = 'vocab_challenge_state_v1';
+const STORAGE_KEY = 'vocab_challenge_state_v2';
 
 // App-level state
 let dataset = null;
@@ -80,7 +80,7 @@ function saveState() {
       options: {
         showExplanations: $('opt-explanations')?.checked ?? true,
         shuffle: $('opt-shuffle')?.checked ?? false,
-        useTimer: $('opt-timer')?.checked ?? true
+        useTimer: $('opt-timer')?.checked ?? false
       },
       attempt,
       completedAttempt
@@ -125,7 +125,9 @@ function renderStartScreen(saved) {
   if (saved?.options) {
     $('opt-explanations').checked = saved.options.showExplanations !== false;
     $('opt-shuffle').checked = Boolean(saved.options.shuffle);
-    $('opt-timer').checked = saved.options.useTimer !== false;
+    $('opt-timer').checked = Boolean(saved.options.useTimer);
+  } else {
+    $('opt-timer').checked = false;
   }
 
   selectedTestId = saved?.selectedTestId && dataset.tests.some((t) => t.id === saved.selectedTestId)
@@ -169,7 +171,9 @@ function updateSelectedTestMeta() {
   const test = getTestById(selectedTestId);
   if (!test) return;
   $('meta-count').textContent = `${test.questions.length} câu`;
-  $('meta-time').textContent = `${test.estimatedMinutes || 25} phút`;
+  $('meta-time').textContent = $('opt-timer')?.checked
+    ? `${test.estimatedMinutes || 25} phút`
+    : 'Không giới hạn';
 }
 
 function renderResumeBanner() {
@@ -835,6 +839,11 @@ function finishReviewSession() {
 function bindEvents() {
   $('student-name').addEventListener('input', () => {
     $('name-error').classList.add('hidden');
+  });
+
+  $('opt-timer').addEventListener('change', () => {
+    updateSelectedTestMeta();
+    saveState();
   });
 
   $('btn-start').addEventListener('click', () => startNewQuiz(selectedTestId));
