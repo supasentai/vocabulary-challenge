@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vocabulary Challenge – Kiểm tra từ vựng tiếng Anh</title>
+  <meta name="description" content="Website kiểm tra từ vựng tiếng Anh tương tác dành cho học sinh Việt Nam. Làm bài từng câu, chấm điểm thông minh, giải thích chi tiết và ôn lại câu sai." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main id="app" class="app-shell">
+    <!-- Loading State -->
+    <div id="screen-loading" class="screen screen-center active">
+      <div class="loader-card">
+        <div class="spinner" aria-hidden="true"></div>
+        <p class="muted">Đang tải bộ câu hỏi...</p>
+      </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="screen-start" class="screen">
+      <div class="container">
+        <header class="hero">
+          <div class="brand-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+              <path d="m9 10 2 2 4-4" />
+            </svg>
+            <span>Luyện trí nhớ chủ động</span>
+          </div>
+          <h1 id="app-title" class="hero-title">Vocabulary Challenge</h1>
+          <p id="app-subtitle" class="hero-subtitle">Bạn còn nhớ bao nhiêu từ vựng đã học?</p>
+        </header>
+
+        <!-- Resume Banner (hidden unless saved in-progress state exists) -->
+        <section id="resume-banner" class="resume-banner hidden" aria-live="polite">
+          <div class="resume-info">
+            <span class="resume-tag">Đang làm dở</span>
+            <p id="resume-text" class="resume-text"></p>
+          </div>
+          <div class="resume-actions">
+            <button id="btn-resume" type="button" class="btn btn-primary btn-sm">Tiếp tục làm bài</button>
+            <button id="btn-discard-saved" type="button" class="btn btn-ghost btn-sm">Bắt đầu mới</button>
+          </div>
+        </section>
+
+        <section class="card start-card">
+          <div class="field-group">
+            <label for="student-name" class="field-label">Họ và tên học sinh <span class="required">*</span></label>
+            <input
+              id="student-name"
+              type="text"
+              class="text-input"
+              placeholder="Ví dụ: Nguyễn Minh Anh"
+              autocomplete="name"
+              maxlength="80"
+            />
+            <p id="name-error" class="field-error hidden">Vui lòng nhập họ và tên trước khi bắt đầu.</p>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Chọn bài kiểm tra</span>
+            <div id="test-selector" class="test-grid" role="radiogroup" aria-label="Chọn bài kiểm tra">
+              <!-- Populated dynamically from data/tests.json -->
+            </div>
+          </div>
+
+          <div class="meta-strip" id="selected-test-meta">
+            <div class="meta-item">
+              <span class="meta-label">Số lượng câu hỏi</span>
+              <strong id="meta-count" class="meta-value">50 câu</strong>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-label">Thời gian dự kiến</span>
+              <strong id="meta-time" class="meta-value">25 phút</strong>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-label">Thang điểm</span>
+              <strong class="meta-value">10 điểm</strong>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Tùy chọn làm bài</span>
+            <div class="toggles-list">
+              <label class="toggle-row" for="opt-explanations">
+                <div class="toggle-copy">
+                  <span class="toggle-title">Giải thích sau mỗi câu</span>
+                  <span class="toggle-desc">Hiển thị nghĩa, ví dụ và mẹo nhớ ngay sau khi chấm</span>
+                </div>
+                <input id="opt-explanations" type="checkbox" class="switch-input" checked />
+                <span class="switch-slider" aria-hidden="true"></span>
+              </label>
+
+              <label class="toggle-row" for="opt-shuffle">
+                <div class="toggle-copy">
+                  <span class="toggle-title">Đảo thứ tự câu hỏi</span>
+                  <span class="toggle-desc">Xáo trộn ngẫu nhiên các câu trong bài kiểm tra</span>
+                </div>
+                <input id="opt-shuffle" type="checkbox" class="switch-input" />
+                <span class="switch-slider" aria-hidden="true"></span>
+              </label>
+
+              <label class="toggle-row" for="opt-timer">
+                <div class="toggle-copy">
+                  <span class="toggle-title">Đồng hồ đếm ngược 25 phút</span>
+                  <span class="toggle-desc">Giúp luyện tốc độ làm bài như kiểm tra thật</span>
+                </div>
+                <input id="opt-timer" type="checkbox" class="switch-input" checked />
+                <span class="switch-slider" aria-hidden="true"></span>
+              </label>
+            </div>
+          </div>
+
+          <button id="btn-start" type="button" class="btn btn-primary btn-lg btn-block">
+            Bắt đầu làm bài
+          </button>
+          <p class="start-note">Làm bài từ trí nhớ, không tra từ điển. Tiến độ được lưu tự động trên thiết bị của bạn.</p>
+        </section>
+      </div>
+    </div>
+
+    <!-- Quiz & Review Screen (One question at a time) -->
+    <div id="screen-quiz" class="screen">
+      <div class="quiz-container">
+        <header class="quiz-topbar">
+          <div class="topbar-left">
+            <button id="btn-exit-quiz" type="button" class="icon-btn" title="Quay lại màn hình chính" aria-label="Quay lại">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+              </svg>
+            </button>
+            <div class="quiz-counter-wrap">
+              <span id="quiz-mode-pill" class="mode-pill hidden">Ôn lại câu sai</span>
+              <span id="quiz-counter" class="quiz-counter">Câu 1/50</span>
+            </div>
+          </div>
+
+          <div class="topbar-right">
+            <div id="quiz-stats" class="stat-pills">
+              <span class="stat-pill stat-correct">Đúng <strong id="stat-correct-val">0</strong></span>
+              <span class="stat-pill stat-wrong">Sai <strong id="stat-wrong-val">0</strong></span>
+            </div>
+            <div id="quiz-timer" class="timer-pill hidden" aria-label="Thời gian còn lại">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span id="timer-display">25:00</span>
+            </div>
+            <button id="btn-toggle-exp" type="button" class="exp-toggle-btn" title="Bật hoặc tắt giải thích tự động">
+              <span id="exp-toggle-label">Giải thích: Bật</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Review Mode Progress Banner -->
+        <div id="review-status-bar" class="review-status-bar hidden">
+          <span id="review-status-text">Bạn đã nhớ lại 0/0 từ.</span>
+          <button id="btn-finish-review-early" type="button" class="link-btn">Kết thúc ôn tập</button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track">
+          <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+
+        <!-- Single Question Card -->
+        <section id="question-card" class="card question-card">
+          <div class="question-head">
+            <span id="q-section" class="section-badge">VIẾT TỪ TIẾNG ANH</span>
+            <p id="q-instruction" class="q-instruction"></p>
+          </div>
+
+          <div class="question-body">
+            <h2 id="q-prompt" class="q-prompt">Hộ chiếu</h2>
+            <p id="q-hint" class="q-hint hidden"></p>
+          </div>
+
+          <!-- Text Answer Input -->
+          <div id="input-text-wrap" class="answer-area">
+            <input
+              id="answer-input"
+              type="text"
+              class="answer-input"
+              placeholder="Nhập câu trả lời của bạn"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              aria-label="Nhập câu trả lời của bạn"
+            />
+          </div>
+
+          <!-- Choice Buttons (used only for Section IV confusable verbs) -->
+          <div id="input-choice-wrap" class="choice-area hidden" role="radiogroup" aria-label="Chọn đáp án">
+            <!-- Populated per question -->
+          </div>
+
+          <!-- Pre-check Action Buttons -->
+          <div id="pre-check-actions" class="quiz-actions">
+            <button id="btn-check" type="button" class="btn btn-primary btn-lg btn-block">
+              Kiểm tra đáp án
+            </button>
+            <button id="btn-forgot" type="button" class="btn btn-ghost btn-md btn-block">
+              Chưa nhớ
+            </button>
+          </div>
+
+          <!-- Immediate Feedback Panel (shown right after checking or clicking Chưa nhớ) -->
+          <div id="feedback-panel" class="feedback-panel hidden" aria-live="polite">
+            <div class="feedback-header">
+              <span id="fb-icon" class="fb-icon" aria-hidden="true">✓</span>
+              <span id="fb-title" class="fb-title">Chính xác!</span>
+            </div>
+
+            <!-- Student answer & typo diff (for wrong answers) -->
+            <div id="fb-comparison" class="fb-comparison hidden">
+              <div class="fb-row">
+                <span class="fb-label">Bạn trả lời:</span>
+                <span id="fb-user-answer" class="fb-user-val"></span>
+              </div>
+              <div class="fb-row">
+                <span class="fb-label">Đáp án đúng:</span>
+                <strong id="fb-correct-answer" class="fb-correct-val"></strong>
+              </div>
+              <p id="fb-typo-note" class="fb-typo-note hidden"></p>
+            </div>
+
+            <!-- Self-evaluation prompt for open Vietnamese answers -->
+            <div id="fb-self-eval" class="self-eval-box hidden">
+              <p class="self-eval-text">
+                Nếu cách diễn đạt tiếng Việt của bạn đúng nghĩa với đáp án chuẩn, bạn có thể tự đánh giá câu này:
+              </p>
+              <button id="btn-self-eval-accept" type="button" class="btn btn-outline-success btn-sm">
+                Câu trả lời của mình đúng nghĩa (Tự đánh giá)
+              </button>
+            </div>
+
+            <!-- Standard answer summary -->
+            <div class="fb-word-summary">
+              <div class="fb-word-line">
+                <strong id="fb-headword" class="fb-headword">passport (n)</strong>
+                <span class="fb-dash">–</span>
+                <span id="fb-meaning" class="fb-meaning">hộ chiếu</span>
+              </div>
+              <div id="fb-ipa" class="fb-ipa"></div>
+            </div>
+
+            <!-- On-demand button when explanations are toggled OFF -->
+            <button id="btn-show-exp-once" type="button" class="btn-show-exp hidden">
+              Xem giải thích
+            </button>
+
+            <!-- Explanation Details -->
+            <div id="fb-explanation-box" class="fb-explanation-box">
+              <div class="fb-exp-block">
+                <span class="fb-exp-label">Giải thích</span>
+                <p id="fb-explanation" class="fb-exp-text"></p>
+              </div>
+              <div class="fb-exp-block">
+                <span class="fb-exp-label">Ví dụ</span>
+                <p id="fb-example-en" class="fb-example-en"></p>
+                <p id="fb-example-vi" class="fb-example-vi"></p>
+              </div>
+              <div id="fb-tip-block" class="fb-tip-block hidden">
+                <span class="fb-tip-badge">Lưu ý</span>
+                <p id="fb-tip" class="fb-tip-text"></p>
+              </div>
+            </div>
+
+            <button id="btn-next" type="button" class="btn btn-primary btn-lg btn-block fb-next-btn">
+              Câu tiếp theo →
+            </button>
+          </div>
+        </section>
+
+        <p class="kbd-hint">Mẹo trên máy tính: nhấn <kbd>Enter</kbd> để kiểm tra và chuyển câu tiếp theo.</p>
+      </div>
+    </div>
+
+    <!-- Review Complete Screen -->
+    <div id="screen-review-done" class="screen screen-center">
+      <div class="container narrow">
+        <section class="card celebration-card">
+          <div class="celebration-icon" aria-hidden="true">🎉</div>
+          <h2 class="celebration-title">Xuất sắc! Bạn đã ôn xong toàn bộ từ cần nhớ!</h2>
+          <p id="review-done-desc" class="celebration-desc">
+            Bạn đã trả lời đúng lại tất cả các câu sai. Điểm số bài kiểm tra gốc vẫn được giữ nguyên.
+          </p>
+          <div class="celebration-actions">
+            <button id="btn-back-to-results" type="button" class="btn btn-primary btn-lg btn-block">
+              Quay lại trang kết quả
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="screen-results" class="screen">
+      <div class="container">
+        <section class="card result-hero-card">
+          <div class="result-top-meta">
+            <span id="res-test-title" class="section-badge">Bài kiểm tra 1</span>
+            <span id="res-student-name" class="res-student-name">Học sinh</span>
+          </div>
+
+          <div class="score-showcase">
+            <div class="score-ring-wrap">
+              <div class="score-big">
+                <span id="res-score">0,0</span>
+                <span class="score-max">/ 10</span>
+              </div>
+              <span id="res-accuracy" class="score-acc">Chính xác 0%</span>
+            </div>
+            <div class="result-feedback-box">
+              <h2 id="res-headline" class="res-headline">Hoàn thành bài kiểm tra!</h2>
+              <p id="res-comment" class="res-comment"></p>
+              <p id="res-self-eval-note" class="res-self-eval-note hidden"></p>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-box stat-box-green">
+              <span class="stat-box-label">Câu đúng</span>
+              <strong id="res-correct" class="stat-box-num">0</strong>
+            </div>
+            <div class="stat-box stat-box-red">
+              <span class="stat-box-label">Câu sai</span>
+              <strong id="res-wrong" class="stat-box-num">0</strong>
+            </div>
+            <div class="stat-box stat-box-amber">
+              <span class="stat-box-label">Chưa nhớ</span>
+              <strong id="res-forgot" class="stat-box-num">0</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box-label">Thời gian</span>
+              <strong id="res-duration" class="stat-box-num">00:00</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box-label">Chuỗi đúng dài nhất</span>
+              <strong id="res-streak" class="stat-box-num">0</strong>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skill Breakdown -->
+        <section class="card skills-card">
+          <h3 class="card-heading">Phân tích theo từng kỹ năng</h3>
+          <div id="skills-breakdown" class="skills-list">
+            <!-- Populated dynamically -->
+          </div>
+        </section>
+
+        <!-- Action Buttons -->
+        <section class="results-actions-grid">
+          <button id="btn-review-wrong" type="button" class="btn btn-primary btn-lg">
+            Ôn lại câu sai
+          </button>
+          <button id="btn-view-all-answers" type="button" class="btn btn-secondary btn-lg">
+            Xem toàn bộ đáp án
+          </button>
+          <button id="btn-download-report" type="button" class="btn btn-outline btn-lg">
+            Tải kết quả gửi giáo viên
+          </button>
+          <button id="btn-copy-summary" type="button" class="btn btn-outline btn-lg">
+            Sao chép tóm tắt kết quả
+          </button>
+          <button id="btn-retry-test" type="button" class="btn btn-ghost btn-md">
+            Làm lại bài này
+          </button>
+          <button id="btn-other-test" type="button" class="btn btn-ghost btn-md">
+            Làm bài kiểm tra còn lại
+          </button>
+        </section>
+
+        <!-- Full Answer Sheet (collapsible section) -->
+        <section id="all-answers-section" class="card answers-card hidden">
+          <div class="answers-header">
+            <h3 class="card-heading">Chi tiết toàn bộ đáp án</h3>
+            <div class="filter-pills" id="answers-filter" role="tablist">
+              <button type="button" class="filter-pill active" data-filter="all">Tất cả</button>
+              <button type="button" class="filter-pill" data-filter="missed">Sai & Chưa nhớ</button>
+              <button type="button" class="filter-pill" data-filter="correct">Đúng</button>
+            </div>
+          </div>
+          <div id="answers-list" class="answers-list"></div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
