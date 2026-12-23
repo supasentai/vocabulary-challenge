@@ -2396,15 +2396,15 @@
           "id": "t3-q1",
           "number": 1,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Hộ chiếu”?",
           "choices": [
-            "passpot",
+            "airport",
             "passport",
-            "pasport",
-            "passpost"
+            "passage",
+            "postcard"
           ],
           "answer": "passport",
           "accepted": [
@@ -2413,24 +2413,24 @@
           "headword": "passport (n)",
           "ipa": "/ˈpɑːspɔːt/ (UK) · /ˈpæspɔːrt/ (US)",
           "meaning": "hộ chiếu",
-          "explanation": "Passport (2 chữ 's' và có chữ 'r' trước 't') là giấy tờ xác nhận danh tính và quốc tịch khi đi nước ngoài.",
+          "explanation": "Passport là hộ chiếu. Phân biệt với các từ viết gần giống/liên quan: airport (sân bay), passage (đoạn văn/lối đi), postcard (bưu thiếp).",
           "exampleEn": "Please show your passport at the check-in desk.",
           "exampleVi": "Vui lòng xuất trình hộ chiếu tại quầy làm thủ tục.",
-          "tip": "Nhớ ghép 2 phần: pass + port = passport."
+          "tip": "Phân biệt: passport (hộ chiếu) ≠ airport (sân bay) ≠ postcard (bưu thiếp)."
         },
         {
           "id": "t3-q2",
           "number": 2,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Sự phát âm”?",
           "choices": [
             "pronounce",
-            "pronounciation",
+            "punctuation",
             "pronunciation",
-            "pronuncation"
+            "presentation"
           ],
           "answer": "pronunciation",
           "accepted": [
@@ -2439,16 +2439,16 @@
           "headword": "pronunciation (n)",
           "ipa": "/prəˌnʌnsiˈeɪʃn/",
           "meaning": "sự phát âm",
-          "explanation": "Động từ là 'pronounce' (có 'ou'), nhưng khi chuyển sang danh từ 'pronunciation' thì bỏ chữ 'o' và viết là 'nun'.",
+          "explanation": "Pronunciation là danh từ mang nghĩa sự phát âm. Phân biệt với: pronounce (động từ – phát âm), punctuation (dấu câu), presentation (bài thuyết trình).",
           "exampleEn": "Good pronunciation makes your English easier to understand.",
           "exampleVi": "Phát âm tốt giúp tiếng Anh của bạn dễ hiểu hơn.",
-          "tip": "Không bao giờ viết 'pronounciation' — đúng là pro-nun-ci-a-tion."
+          "tip": "pronunciation (sự phát âm) ≠ punctuation (dấu câu) ≠ pronounce (v – phát âm)."
         },
         {
           "id": "t3-q3",
           "number": 3,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Ở nước ngoài”?",
@@ -2474,15 +2474,15 @@
           "id": "t3-q4",
           "number": 4,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Thứ hai mươi”?",
           "choices": [
-            "twentyth",
-            "twentith",
+            "twenty",
+            "twelfth",
             "twentieth",
-            "twenteeth"
+            "twelve"
           ],
           "answer": "twentieth",
           "accepted": [
@@ -2491,16 +2491,16 @@
           "headword": "twentieth (ordinal)",
           "ipa": "/ˈtwentiəθ/",
           "meaning": "thứ hai mươi",
-          "explanation": "Với các số tròn chục kết thúc bằng '-y' (twenty, thirty...), đổi 'y' thành 'ie' rồi thêm 'th' → twentieth.",
+          "explanation": "Twentieth là số thứ tự 'thứ hai mươi'. Phân biệt với: twenty (số đếm 20), twelfth (thứ mười hai), twelve (số đếm 12).",
           "exampleEn": "Today is the twentieth of November.",
           "exampleVi": "Hôm nay là ngày 20 tháng 11.",
-          "tip": "twenty → twent + ie + th = twentieth."
+          "tip": "twenty (20) → twentieth (thứ 20); twelve (12) → twelfth (thứ 12)."
         },
         {
           "id": "t3-q5",
           "number": 5,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Góc (hình học)”?",
@@ -2526,15 +2526,15 @@
           "id": "t3-q6",
           "number": 6,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Phong cảnh”?",
           "choices": [
             "scenery",
-            "senery",
-            "scenary",
-            "century"
+            "scene",
+            "century",
+            "screen"
           ],
           "answer": "scenery",
           "accepted": [
@@ -2543,24 +2543,24 @@
           "headword": "scenery (n)",
           "ipa": "/ˈsiːnəri/",
           "meaning": "phong cảnh",
-          "explanation": "Scenery là danh từ không đếm được chỉ cảnh đẹp thiên nhiên. Chữ 'c' sau 's' là âm câm (từ gốc 'scene').",
+          "explanation": "Scenery là phong cảnh thiên nhiên. Phân biệt với: scene (cảnh trong phim/hiện trường), century (thế kỷ), screen (màn hình).",
           "exampleEn": "We stopped the car to admire the coastal scenery.",
           "exampleVi": "Chúng tôi dừng xe để ngắm phong cảnh ven biển.",
-          "tip": "Viết đúng: scene + ry = scenery."
+          "tip": "scenery (phong cảnh) ≠ century (thế kỷ) ≠ screen (màn hình)."
         },
         {
           "id": "t3-q7",
           "number": 7,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Lịch trình, thời gian biểu”?",
           "choices": [
-            "scedule",
-            "shedule",
+            "scheme",
+            "scholar",
             "schedule",
-            "schedual"
+            "sculpture"
           ],
           "answer": "schedule",
           "accepted": [
@@ -2569,16 +2569,16 @@
           "headword": "schedule (n)",
           "ipa": "/ˈʃedjuːl/ (UK) · /ˈskedʒuːl/ (US)",
           "meaning": "lịch trình",
-          "explanation": "Schedule bắt đầu bằng cụm chữ 'sch-' và kết thúc bằng '-ule'.",
+          "explanation": "Schedule là lịch trình, thời gian biểu. Phân biệt với các từ viết gần giống: scheme (kế hoạch/đề án), scholar (học giả), sculpture (tác phẩm điêu khắc).",
           "exampleEn": "Everything went according to schedule.",
           "exampleVi": "Mọi thứ diễn ra đúng theo lịch trình.",
-          "tip": "Nhớ viết đủ 3 chữ đầu: s-c-h-e-d-u-l-e."
+          "tip": "schedule = lịch trình; scholar = học giả; scheme = kế hoạch."
         },
         {
           "id": "t3-q8",
           "number": 8,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Nguyên âm”?",
@@ -2604,15 +2604,15 @@
           "id": "t3-q9",
           "number": 9,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Quyết định (danh từ)”?",
           "choices": [
             "decide",
-            "decition",
+            "division",
             "decision",
-            "deciding"
+            "direction"
           ],
           "answer": "decision",
           "accepted": [
@@ -2621,23 +2621,23 @@
           "headword": "decision (n)",
           "ipa": "/dɪˈsɪʒn/",
           "meaning": "quyết định",
-          "explanation": "Decision (đuôi -sion) là danh từ của động từ 'decide'.",
+          "explanation": "Decision là danh từ 'quyết định' (từ động từ decide). Phân biệt với: division (sự phân chia/phép chia), direction (phương hướng).",
           "exampleEn": "We need to make a final decision today.",
           "exampleVi": "Chúng ta cần đưa ra quyết định cuối cùng trong hôm nay.",
-          "tip": "Cụm hay dùng: make a decision (đưa ra quyết định)."
+          "tip": "decide (v) → decision (n – quyết định) ≠ division (sự phân chia)."
         },
         {
           "id": "t3-q10",
           "number": 10,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Tập trung (động từ)”?",
           "choices": [
             "concentrate",
-            "consenstrate",
-            "concenter",
+            "consider",
+            "continue",
             "contract"
           ],
           "answer": "concentrate",
@@ -2647,21 +2647,21 @@
           "headword": "concentrate (v)",
           "ipa": "/ˈkɒnsntreɪt/",
           "meaning": "tập trung",
-          "explanation": "Concentrate (v) nghĩa là tập trung chú ý vào việc đang làm, thường đi với giới từ 'on'.",
+          "explanation": "Concentrate (v) nghĩa là tập trung chú ý. Phân biệt với: consider (cân nhắc), continue (tiếp tục), contract (hợp đồng/co lại).",
           "exampleEn": "Turn off the TV so you can concentrate on your lesson.",
           "exampleVi": "Tắt TV đi để bạn có thể tập trung vào bài học.",
-          "tip": "Tách 3 phần: con - cen - trate."
+          "tip": "concentrate on = tập trung vào; consider = cân nhắc."
         },
         {
           "id": "t3-q11",
           "number": 11,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Giám đốc”?",
           "choices": [
-            "directer",
+            "manager",
             "director",
             "direction",
             "direct"
@@ -2673,16 +2673,16 @@
           "headword": "director (n)",
           "ipa": "/daɪˈrektər/",
           "meaning": "giám đốc, đạo diễn",
-          "explanation": "Director dùng đuôi '-or' (không phải '-er') để chỉ người điều hành công ty hoặc đạo diễn phim.",
+          "explanation": "Director là giám đốc (hoặc đạo diễn). Phân biệt với: manager (người quản lý), direction (phương hướng), direct (trực tiếp/chỉ đạo).",
           "exampleEn": "The director thanked all employees for their hard work.",
           "exampleVi": "Giám đốc đã cảm ơn toàn bộ nhân viên vì sự chăm chỉ của họ.",
-          "tip": "Nhớ đuôi '-or': direc-tor (giống actor, doctor)."
+          "tip": "director (giám đốc) ≠ manager (người quản lý) ≠ direction (phương hướng)."
         },
         {
           "id": "t3-q12",
           "number": 12,
           "section": "TRẮC NGHIỆM • CHỌN TỪ TIẾNG ANH",
-          "sectionInstruction": "Chọn từ tiếng Anh viết đúng chính tả và đúng nghĩa.",
+          "sectionInstruction": "Chọn từ tiếng Anh đúng nghĩa nhất (chú ý phân biệt các từ viết gần giống hoặc nghĩa gần giống).",
           "skill": "en_recall",
           "inputType": "choice",
           "prompt": "Từ nào mang nghĩa là “Vali”?",
