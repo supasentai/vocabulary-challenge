@@ -1,5 +1,11 @@
 import { gradeAnswer } from './grader.js';
 import {
+  playCorrectSound,
+  playWrongSound,
+  playForgotSound,
+  playCompleteSound
+} from './sound.js';
+import {
   computeSummary,
   generateFeedback,
   formatScoreVi,
@@ -22,6 +28,9 @@ let completedAttempt = null;
 
 // Review mode state (separate from original score)
 let reviewSession = null;
+
+// Sound preference (enabled by default)
+let soundEnabled = true;
 
 // Transient UI state for current question
 let currentGraded = false;
@@ -80,7 +89,8 @@ function saveState() {
       options: {
         showExplanations: $('opt-explanations')?.checked ?? true,
         shuffle: $('opt-shuffle')?.checked ?? false,
-        useTimer: $('opt-timer')?.checked ?? false
+        useTimer: $('opt-timer')?.checked ?? false,
+        soundEnabled
       },
       attempt,
       completedAttempt
@@ -126,8 +136,12 @@ function renderStartScreen(saved) {
     $('opt-explanations').checked = saved.options.showExplanations !== false;
     $('opt-shuffle').checked = Boolean(saved.options.shuffle);
     $('opt-timer').checked = Boolean(saved.options.useTimer);
+    soundEnabled = saved.options.soundEnabled !== false;
+    $('opt-sound').checked = soundEnabled;
   } else {
     $('opt-timer').checked = false;
+    soundEnabled = true;
+    $('opt-sound').checked = true;
   }
 
   selectedTestId = saved?.selectedTestId && dataset.tests.some((t) => t.id === saved.selectedTestId)
@@ -240,6 +254,7 @@ function resumeSavedQuiz() {
 function openQuizScreen() {
   showScreen('quiz');
   updateExpToggleUI();
+  updateSoundToggleUI();
   if (!reviewSession && attempt.useTimer) {
     startTimer();
   } else {
@@ -291,6 +306,14 @@ function updateExpToggleUI() {
   const btn = $('btn-toggle-exp');
   btn.classList.toggle('on', Boolean(isOn));
   $('exp-toggle-label').textContent = isOn ? 'Giải thích: Bật' : 'Giải thích: Tắt';
+}
+
+function updateSoundToggleUI() {
+  const btn = $('btn-toggle-sound');
+  if (!btn) return;
+  btn.classList.toggle('on', soundEnabled);
+  $('sound-toggle-label').textContent = soundEnabled ? '🔊' : '🔇';
+  btn.title = soundEnabled ? 'Âm thanh: Đang bật (nhấn để tắt)' : 'Âm thanh: Đang tắt (nhấn để bật)';
 }
 
 function getActiveQuestion() {
@@ -479,6 +502,14 @@ function handleForgot() {
 
 function applyGradingOutcome(q, userAnswer, status, gradeResult) {
   currentGraded = true;
+
+  if (status === 'correct') {
+    playCorrectSound(soundEnabled);
+  } else if (status === 'wrong') {
+    playWrongSound(soundEnabled);
+  } else {
+    playForgotSound(soundEnabled);
+  }
 
   // Lock input so student cannot change answer after grading
   if (q.inputType === 'choice') {
@@ -683,6 +714,7 @@ function finishQuizAttempt() {
   completedAttempt = JSON.parse(JSON.stringify(attempt));
   attempt = null;
   saveState();
+  playCompleteSound(soundEnabled);
   renderResultsScreen();
 }
 
@@ -841,6 +873,7 @@ function finishReviewSession() {
   const count = reviewSession?.totalInitial || 0;
   reviewSession = null;
   $('review-done-desc').textContent = `Bạn đã nhớ và trả lời đúng lại cả ${count}/${count} từ cần ôn tập. Điểm số bài kiểm tra gốc vẫn được giữ nguyên.`;
+  playCompleteSound(soundEnabled);
   showScreen('reviewDone');
 }
 
@@ -855,6 +888,21 @@ function bindEvents() {
 
   $('opt-timer').addEventListener('change', () => {
     updateSelectedTestMeta();
+    saveState();
+  });
+
+  $('opt-sound').addEventListener('change', () => {
+    soundEnabled = $('opt-sound').checked;
+    updateSoundToggleUI();
+    if (soundEnabled) playCorrectSound(true);
+    saveState();
+  });
+
+  $('btn-toggle-sound').addEventListener('click', () => {
+    soundEnabled = !soundEnabled;
+    $('opt-sound').checked = soundEnabled;
+    updateSoundToggleUI();
+    if (soundEnabled) playCorrectSound(true);
     saveState();
   });
 

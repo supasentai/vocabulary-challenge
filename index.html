@@ -106,6 +106,15 @@
                 <span class="switch-slider" aria-hidden="true"></span>
               </label>
 
+              <label class="toggle-row" for="opt-sound">
+                <div class="toggle-copy">
+                  <span class="toggle-title">Âm thanh phản hồi</span>
+                  <span class="toggle-desc">Phát âm thanh nhẹ nhàng khi trả lời đúng hoặc sai</span>
+                </div>
+                <input id="opt-sound" type="checkbox" class="switch-input" checked />
+                <span class="switch-slider" aria-hidden="true"></span>
+              </label>
+
               <label class="toggle-row" for="opt-timer">
                 <div class="toggle-copy">
                   <span class="toggle-title">Bật đồng hồ đếm ngược 25 phút (tùy chọn)</span>
@@ -152,6 +161,9 @@
               </svg>
               <span id="timer-display">25:00</span>
             </div>
+            <button id="btn-toggle-sound" type="button" class="exp-toggle-btn on" title="Bật hoặc tắt âm thanh" aria-label="Bật hoặc tắt âm thanh">
+              <span id="sound-toggle-label">🔊</span>
+            </button>
             <button id="btn-toggle-exp" type="button" class="exp-toggle-btn" title="Bật hoặc tắt giải thích tự động">
               <span id="exp-toggle-label">Giải thích: Bật</span>
             </button>
